@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\develop\\code_6.9\\Sort\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB00EE0-58DF-4C6E-BE97-368CC830386F}|Sort\\Sort.vcxproj|E:\\develop\\code_6.9\\Sort\\Sort\\InsertSort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9AB00EE0-58DF-4C6E-BE97-368CC830386F}|Sort\\Sort.vcxproj|solutionrelative:Sort\\InsertSort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB00EE0-58DF-4C6E-BE97-368CC830386F}|Sort\\Sort.vcxproj|E:\\develop\\code_6.9\\Sort\\Sort\\HeapSort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9AB00EE0-58DF-4C6E-BE97-368CC830386F}|Sort\\Sort.vcxproj|solutionrelative:Sort\\HeapSort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB00EE0-58DF-4C6E-BE97-368CC830386F}|Sort\\Sort.vcxproj|E:\\develop\\code_6.9\\Sort\\Sort\\BubbleSort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9AB00EE0-58DF-4C6E-BE97-368CC830386F}|Sort\\Sort.vcxproj|solutionrelative:Sort\\BubbleSort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InsertSort.c",
+              "DocumentMoniker": "E:\\develop\\code_6.9\\Sort\\Sort\\InsertSort.c",
+              "RelativeDocumentMoniker": "Sort\\InsertSort.c",
+              "ToolTip": "E:\\develop\\code_6.9\\Sort\\Sort\\InsertSort.c",
+              "RelativeToolTip": "Sort\\InsertSort.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-10T05:46:55.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HeapSort.c",
+              "DocumentMoniker": "E:\\develop\\code_6.9\\Sort\\Sort\\HeapSort.c",
+              "RelativeDocumentMoniker": "Sort\\HeapSort.c",
+              "ToolTip": "E:\\develop\\code_6.9\\Sort\\Sort\\HeapSort.c",
+              "RelativeToolTip": "Sort\\HeapSort.c",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-10T05:45:24.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BubbleSort.c",
+              "DocumentMoniker": "E:\\develop\\code_6.9\\Sort\\Sort\\BubbleSort.c",
+              "RelativeDocumentMoniker": "Sort\\BubbleSort.c",
+              "ToolTip": "E:\\develop\\code_6.9\\Sort\\Sort\\BubbleSort.c",
+              "RelativeToolTip": "Sort\\BubbleSort.c",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-10T05:37:19.523Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
